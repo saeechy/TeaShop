@@ -1,0 +1,39 @@
+/* Transparent navbar */
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: transparent;
+    padding: 1rem;
+    z-index: 10;
+}
+
+/* Navbar links & brand */
+.navbar .nav-link,
+.navbar .navbar-brand {
+    color: white !important;
+    font-weight: 500;
+    transition: color 0.3s ease-in-out;
+}
+
+.navbar .nav-link:hover {
+    color: #ffd700 !important; /* Gold highlight */
+}
+
+/* Shop Now button */
+.shop-btn {
+    background-color: #138313;
+    color: #fff;
+    font-weight: 600;
+    padding: 0.5rem 1.2rem;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.shop-btn:hover {
+    background-color: #1cb61c;
+    transform: scale(1.05);
+}
